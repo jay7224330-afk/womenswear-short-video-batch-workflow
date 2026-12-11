@@ -12,7 +12,29 @@
 
 ## 🎬 成片演示
 
-固定机位成片 · 六条同屏 · 5 秒无声
+[视频合集](#reel) · [氛围感案例](#atmosphere) · [固定机位成片](#fixed-camera)
+
+<a name="reel"></a>
+
+### 视频合集
+
+多格合集 · 33 秒无声 · 脱敏剪辑
+
+https://github.com/user-attachments/assets/21fd7284-4cef-452f-b995-c6acd19428a4
+
+<a name="atmosphere"></a>
+
+### 氛围感案例
+
+三条同屏 · 6 秒无声
+
+https://github.com/user-attachments/assets/40377bfa-4c98-4149-9ac9-dd001af05bbf
+
+<a name="fixed-camera"></a>
+
+### 固定机位成片
+
+六条同屏 · 5 秒无声
 
 https://github.com/user-attachments/assets/3e29e6e2-33b1-4e3b-8b84-6cafcdcf1c8d
 
