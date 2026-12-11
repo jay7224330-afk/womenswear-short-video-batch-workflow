@@ -12,9 +12,11 @@
 
 ## 🎬 成片演示
 
-[![六条固定机位成片同屏预览](demo/case-preview.jpg)](demo/case-reel.mp4)
+固定机位成片 · 六条同屏 · 5 秒无声
 
-[观看固定机位成片 · 六条同屏 · 5 秒无声](demo/case-reel.mp4)
+https://github.com/user-attachments/assets/3e29e6e2-33b1-4e3b-8b84-6cafcdcf1c8d
+
+[下载 MP4](https://raw.githubusercontent.com/jay7224330-afk/womenswear-short-video-batch-workflow/main/demo/case-reel.mp4)
 
 | 出片方式 | 看什么 | 适合哪里 |
 | :--- | :--- | :--- |
